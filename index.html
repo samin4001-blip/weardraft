@@ -22,11 +22,14 @@ section{padding:88px 7vw}.section-top{display:flex;align-items:end;justify-conte
 .story{background:#efeee9;color:#0a0a0a;display:grid;grid-template-columns:1fr 1fr;gap:8vw;align-items:center}.story h2{font-size:clamp(40px,6vw,78px);line-height:.9;letter-spacing:-.07em;margin:15px 0}.story p{font-size:13px;line-height:1.9;color:#555;max-width:440px}.story-mark{border:1px solid #bbb;aspect-ratio:1;display:grid;place-items:center;font-size:clamp(70px,15vw,180px);font-weight:900;letter-spacing:-.12em}
 .preorder{background:#111;display:grid;grid-template-columns:1fr auto;align-items:center;gap:30px}.preorder h2{font-size:clamp(35px,5vw,65px);letter-spacing:-.06em;margin:12px 0}.preorder p{color:#aaa;font-size:12px;line-height:1.8;max-width:520px}
 footer{padding:55px 7vw 25px;border-top:1px solid var(--line)}.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:35px}.footer-brand{font-size:22px;font-weight:900;letter-spacing:.18em}.footer-grid p,.footer-grid a{font-size:11px;color:#aaa;line-height:2}.footer-grid h4{font-size:9px;letter-spacing:.2em;text-transform:uppercase}.qr{width:105px;background:#fff;padding:5px;margin-top:10px}.copyright{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;color:#777;font-size:9px;letter-spacing:.1em;display:flex;justify-content:space-between;gap:15px}
-.cart-panel{position:fixed;right:0;top:0;width:min(430px,100%);height:100vh;background:#f4f3ef;color:#090909;z-index:30;padding:26px;transform:translateX(105%);transition:.3s;overflow:auto}.cart-panel.open{transform:translateX(0)}.overlay{position:fixed;inset:0;background:#0009;z-index:29;display:none}.overlay.show{display:block}.cart-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ccc;padding-bottom:18px}.cart-head h2{font-size:20px;letter-spacing:.1em}.close{border:0;background:transparent;font-size:26px;cursor:pointer}.cart-item{padding:18px 0;border-bottom:1px solid #ccc;display:grid;grid-template-columns:1fr auto;gap:10px}.cart-item strong{font-size:12px}.cart-item small{display:block;color:#666;margin-top:6px}.qty{display:flex;align-items:center;gap:10px}.qty button{border:1px solid #aaa;background:transparent;width:25px;height:25px;cursor:pointer}.cart-total{display:flex;justify-content:space-between;padding:22px 0;font-weight:bold}.checkout-form{display:grid;gap:10px}.checkout-form input,.checkout-form textarea{width:100%;padding:13px;border:1px solid #bbb;background:transparent;color:#111;font-size:12px}.checkout-form label{font-size:9px;letter-spacing:.12em;text-transform:uppercase}.checkout-form .btn{width:100%;margin-top:8px}.empty{padding:40px 0;color:#666;font-size:13px}
+.cart-panel{position:fixed;right:0;top:0;width:min(430px,100%);height:100vh;background:#f4f3ef;color:#090909;z-index:30;padding:26px;transform:translateX(105%);transition:.3s;overflow:auto}.cart-panel.open{transform:translateX(0)}.overlay{position:fixed;inset:0;background:#0009;z-index:29;display:none}.overlay.show{display:block}.cart-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ccc;padding-bottom:18px}.cart-head h2{font-size:20px;letter-spacing:.1em}.close{border:0;background:transparent;font-size:26px;cursor:pointer}.cart-item{padding:18px 0;border-bottom:1px solid #ccc;display:grid;grid-template-columns:1fr auto;gap:10px}.cart-item strong{font-size:12px}.cart-item small{display:block;color:#666;margin-top:6px}.qty{display:flex;align-items:center;gap:10px}.qty button{border:1px solid #aaa;background:transparent;width:25px;height:25px;cursor:pointer}.cart-total{display:flex;justify-content:space-between;padding:22px 0;font-weight:bold}.checkout-form{display:grid;gap:10px}.checkout-form input,.checkout-form textarea{width:100%;padding:13px;border:1px solid #bbb;background:transparent;color:#111;font-size:12px}.checkout-form label{font-size:9px;letter-spacing:.12em;text-transform:uppercase}.checkout-form .btn{width:100%;margin-top:8px;background:#080808;color:#f4f3ef;border-color:#080808}.empty{padding:40px 0;color:#666;font-size:13px}
 .notice{font-size:10px;color:#777;line-height:1.6;margin-top:12px}
 @media(max-width:850px){nav{gap:14px}nav a{display:none}.hero{grid-template-columns:1fr;min-height:auto;padding-top:70px}.hero-art{min-height:250px}.hero-art:before{width:250px}.grid{grid-template-columns:repeat(2,1fr)}.product-art{height:260px}.story{grid-template-columns:1fr}.story-mark{max-width:340px}.preorder{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){header{height:68px;padding:0 18px}.brand img{width:38px;height:38px}.brand-word{font-size:15px}.nav-btn{padding:10px}.hero{padding:65px 22px 45px}.hero-art{min-height:210px}.hero-art:before{width:210px}section{padding:65px 22px}.section-top{display:block}.section-top p{margin-top:15px}.grid{gap:9px}.product-art{height:210px}.product-info{display:block}.product-price{display:block;margin-top:8px}.product-actions{flex-direction:column}.story{padding:60px 22px}.preorder{padding:55px 22px}.footer-grid{grid-template-columns:1fr}.copyright{display:block;line-height:2}}
 .hero-logo{position:relative;width:min(30vw,360px);aspect-ratio:1;border-radius:50%;object-fit:cover;display:block;box-shadow:0 20px 50px rgba(0,0,0,.55)}@media(max-width:850px){.hero-logo{width:190px}}@media(max-width:480px){.hero-logo{width:160px}}
+.checkout-form .pay-option{display:flex;gap:12px;align-items:flex-start;border:1px solid #111;padding:13px;text-transform:none;letter-spacing:0;font-size:12px;cursor:pointer}.checkout-form .pay-option input{width:auto;margin-top:2px;accent-color:#111}.checkout-form .pay-option strong{display:block;font-size:12px}.checkout-form .pay-option small{display:block;color:#555;font-size:10px;margin-top:3px;line-height:1.5}
+.checkout-form .pay-option.selected{background:#fff}.bkash-box{display:none;border:1px solid #bbb;padding:13px;font-size:12px;line-height:1.6}.bkash-box.show{display:grid;gap:8px}.bkash-num{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;border:1px solid #ddd;padding:10px 12px}.bkash-num strong{font-size:16px;letter-spacing:.06em}.copy-btn{border:1px solid #111;background:transparent;padding:7px 10px;font-size:9px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}.bkash-box small{color:#555;font-size:10px;line-height:1.6}
+.order-done{display:none;border:1px solid #111;background:#fff;padding:14px;margin-bottom:16px;font-size:12px;line-height:1.6}.order-done.show{display:grid;gap:6px}.order-done strong{font-size:13px}
 </style>
 </head>
 <body>
@@ -69,15 +72,15 @@ footer{padding:55px 7vw 25px;border-top:1px solid var(--line)}.footer-grid{displ
 <div class="overlay" id="overlay" onclick="closeCart()"></div>
 <aside class="cart-panel" id="cartPanel" aria-label="Shopping bag">
   <div class="cart-head"><h2>YOUR BAG</h2><button class="close" onclick="closeCart()" aria-label="Close cart">×</button></div>
-  <div id="cartItems"></div>
+  <div class="order-done" id="orderDone" role="status"></div><div id="cartItems"></div>
   <div class="cart-total"><span>ESTIMATED TOTAL</span><span id="cartTotal">Price on request</span></div>
   <form class="checkout-form" id="orderForm">
-    <label>Your name</label><input required name="name" placeholder="Full name">
+    <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0"><label>Your name</label><input required name="name" placeholder="Full name">
     <label>Phone number</label><input required name="phone" placeholder="+880">
     <label>Delivery address</label><textarea required name="address" rows="2" placeholder="Your delivery address"></textarea>
-    <button class="btn" type="submit">Prepare order request</button>
+    <label>Payment method</label><label class="pay-option"><input type="radio" name="payment" value="Cash on delivery" checked><span><strong>Cash on delivery</strong><small>Pay in cash when your order arrives. Weardraft will confirm your order and delivery before it ships.</small></span></label><label class="pay-option"><input type="radio" name="payment" value="bKash Send Money"><span><strong>bKash (Send Money)</strong><small>Send the total to our bKash number, then enter the transaction ID below.</small></span></label><div class="bkash-box" id="bkashBox"><span>Send Money to this bKash number:</span><div class="bkash-num"><strong id="bkashNum">01954100027</strong><button type="button" class="copy-btn" id="copyBkash">Copy</button></div><label for="trxid">bKash transaction ID</label><input id="trxid" name="trxid" placeholder="e.g. 8N7A6D5EE3"><small>Use Send Money (not Payment or Cash Out) and send the exact total shown in your bag. Weardraft will confirm your payment before shipping.</small></div><button class="btn" type="submit">Prepare order request</button>
   </form>
-  <p class="notice">This preview prepares an order message for Instagram. It does not take payment or confirm stock. Connect a payment gateway and order-management system before accepting live orders.</p>
+  <p class="notice">Your order goes straight to Weardraft. We will confirm availability, final price and delivery with you before anything ships. Pay by cash on delivery, or by bKash Send Money.</p>
 </aside>
 <script>
 const products = [
@@ -106,7 +109,41 @@ box.innerHTML=cart.map(x=>{const p=products.find(y=>y.id===x.id);return `<div cl
 function changeQty(key,d){const x=cart.find(y=>y.key===key);if(x){x.qty+=d;if(x.qty<=0)cart=cart.filter(y=>y.key!==key)}renderCart()}
 function openCart(){document.getElementById("cartPanel").classList.add("open");document.getElementById("overlay").classList.add("show")}
 function closeCart(){document.getElementById("cartPanel").classList.remove("open");document.getElementById("overlay").classList.remove("show")}
-document.getElementById("orderForm").addEventListener("submit",e=>{e.preventDefault();if(!cart.length){alert("Your bag is empty.");return}const f=new FormData(e.target);let lines=cart.map(x=>{let p=products.find(y=>y.id===x.id);return `${p.name} | Size ${x.size} | ${x.color} | Qty ${x.qty} | ${money(p.price)}`});let msg=`WEARDRAFT ORDER REQUEST%0A%0AName: ${encodeURIComponent(f.get("name"))}%0APhone: ${encodeURIComponent(f.get("phone"))}%0AAddress: ${encodeURIComponent(f.get("address"))}%0A%0A${encodeURIComponent(lines.join("\n"))}%0A%0APlease confirm availability, final price and delivery.`;const url="https://www.instagram.com/weardraft.co/";navigator.clipboard?.writeText(decodeURIComponent(msg.replaceAll("%0A","\n"))).then(()=>alert("Order details copied. Opening Weardraft Instagram so you can send your request in a DM." )).catch(()=>alert("Open Weardraft Instagram and send your order details."));window.open(url,"_blank","noopener")});
-document.getElementById("heroLogo").src=document.querySelector(".brand img").src;document.getElementById("year").textContent=new Date().getFullYear();renderProducts();renderCart();
+const WEB3FORMS_KEY="dd763b55-3bf5-4ab8-81f1-8cae24ee3e21";
+document.getElementById("orderForm").addEventListener("submit",async e=>{
+ e.preventDefault();
+ if(!cart.length){alert("Your bag is empty.");return}
+ const f=new FormData(e.target);
+ if(f.get("website"))return;
+ if(WEB3FORMS_KEY.startsWith("PASTE")){alert("Online ordering is not switched on yet. Please message Weardraft on Instagram.");return}
+ const items=cart.map(x=>{const p=products.find(y=>y.id===x.id);return{name:p.name,size:x.size,color:x.color,qty:x.qty,price:p.price}});
+ const total=items.every(i=>i.price!=null)?items.reduce((n,i)=>n+i.price*i.qty,0):null;
+ const orderId="WD-"+Date.now().toString(36).toUpperCase();
+ const payment=f.get("payment");
+ const itemText=items.map(i=>i.qty+" x "+i.name+" ("+i.size+", "+i.color+") - "+(i.price==null?"price on request":"৳"+i.price)).join("\n");
+ const payload={access_key:WEB3FORMS_KEY,subject:"New Weardraft order "+orderId+" - "+f.get("name"),from_name:"Weardraft Orders",order_id:orderId,name:f.get("name"),phone:f.get("phone"),address:f.get("address"),payment,bkash_transaction_id:payment==="bKash Send Money"?(f.get("trxid")||""):"n/a",items:itemText,total:total==null?"To be confirmed":"৳"+total};
+ const btn=e.target.querySelector('button[type="submit"]'),label=btn.textContent;
+ btn.disabled=true;btn.textContent="Sending…";
+ try{
+  const r=await fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(payload)});
+  const j=await r.json();
+  if(!j.success)throw new Error("rejected");
+  cart=[];renderCart();e.target.reset();
+  document.querySelector('input[name="payment"]').dispatchEvent(new Event("change"));
+  const done=document.getElementById("orderDone");
+  done.innerHTML="";
+  const h=document.createElement("strong");h.textContent="Thank you! Your order "+orderId+" has been received.";
+  const m=document.createElement("span");m.textContent=(payment==="bKash Send Money"?"We will check your bKash payment and contact you on your phone number to confirm delivery.":"We will contact you on your phone number to confirm availability, final price and delivery.");
+  done.appendChild(h);done.appendChild(m);done.classList.add("show");
+  document.getElementById("cartPanel").scrollTo({top:0});
+ }catch(err){
+  alert("Sorry, your order could not be sent. Please check your connection and try again.");
+ }finally{btn.disabled=false;btn.textContent=label}
+});
+document.getElementById("heroLogo").src=document.querySelector(".brand img").src;(function(){const radios=document.querySelectorAll('input[name="payment"]'),box=document.getElementById("bkashBox"),trx=document.getElementById("trxid");
+function sync(){const v=document.querySelector('input[name="payment"]:checked').value,b=v==="bKash Send Money";box.classList.toggle("show",b);trx.required=b;radios.forEach(r=>r.closest(".pay-option").classList.toggle("selected",r.checked))}
+radios.forEach(r=>r.addEventListener("change",sync));sync();
+document.getElementById("copyBkash").addEventListener("click",e=>{const n=document.getElementById("bkashNum").textContent;(navigator.clipboard?navigator.clipboard.writeText(n):Promise.reject()).then(()=>{e.target.textContent="Copied"}).catch(()=>{e.target.textContent="Select number"});setTimeout(()=>{e.target.textContent="Copy"},1800)})})();
+document.getElementById("year").textContent=new Date().getFullYear();renderProducts();renderCart();
 </script>
 </body></html>
